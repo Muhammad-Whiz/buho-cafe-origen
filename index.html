@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORIGEN — Café de Especialidad · Montevideo</title>
+<meta name="description" content="ORIGEN — café de especialidad en Montevideo. Tostamos, servimos y contamos historias. Reservá tu mesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23120B08'/%3E%3Ccircle cx='11' cy='14' r='4' fill='%23C68B59'/%3E%3Ccircle cx='21' cy='14' r='4' fill='%23C68B59'/%3E%3Ccircle cx='11' cy='14' r='1.8' fill='%23120B08'/%3E%3Ccircle cx='21' cy='14' r='1.8' fill='%23120B08'/%3E%3Cpath d='M16 18l-2.5 4h5z' fill='%23D96C3F'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ══════════════ PRELOADER ══════════════ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-eye">
+    <span class="preloader-pupil"></span>
+    <span class="preloader-lid"></span>
+  </div>
+  <div class="preloader-brand">ORIGEN</div>
+  <div class="preloader-count" id="preCount">0</div>
+</div>
+
+<!-- ══════════════ CURSOR ══════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ══════════════ NAV ══════════════ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#hero" data-magnetic>O·R</a>
+  <nav class="nav-links">
+    <a href="#historia" data-magnetic>Historia</a>
+    <a href="#menu" data-magnetic>Carta</a>
+    <a href="#ritual" data-magnetic>El Ritual</a>
+    <a href="#galeria" data-magnetic>Galería</a>
+  </nav>
+  <a class="nav-cta" href="#reservas" data-magnetic>Reservar</a>
+</header>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-grain"></div>
+    <div class="hero-glow"></div>
+  </div>
+
+  <p class="hero-kicker reveal"><span class="dot"></span> Café de especialidad · Montevideo · desde 2019</p>
+
+  <h1 class="hero-title" aria-label="ORIGEN">
+    <span class="lt">O</span><span class="lt">R</span><span class="lt">I</span><span class="lt">G</span><span class="lt">E</span><span class="lt">N</span>
+  </h1>
+
+  <p class="hero-sub reveal">
+    Tostamos en origen. Servimos con obsesión.<br>
+    Cada taza es una pequeña ceremonia — y <em>vos</em> sos parte de ella.
+  </p>
+
+  <div class="hero-cta reveal">
+    <a class="btn btn-solid" href="#reservas" data-magnetic>Reservar una mesa</a>
+    <a class="btn btn-ghost" href="#menu" data-magnetic>Ver la carta <span class="arrow">→</span></a>
+  </div>
+
+  <!-- Animated owl barista -->
+  <div class="owl-stage" aria-hidden="true">
+    <svg class="owl" viewBox="0 0 260 300" role="img">
+      <!-- cup -->
+      <g class="owl-cup">
+        <path d="M96 252 h68 v26 a14 14 0 0 1 -14 14 h-40 a14 14 0 0 1 -14 -14 Z" fill="#F3E9DC"/>
+        <path d="M164 258 q26 4 24 20 q-2 14 -26 12" fill="none" stroke="#F3E9DC" stroke-width="7" stroke-linecap="round"/>
+        <!-- steam -->
+        <path class="steam s1" d="M116 240 q-8 -14 0 -26 q8 -12 0 -24" fill="none" stroke="#F3E9DC" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        <path class="steam s2" d="M136 242 q-8 -16 0 -28 q8 -12 0 -26" fill="none" stroke="#F3E9DC" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+        <path class="steam s3" d="M154 240 q-8 -14 0 -26 q8 -12 0 -24" fill="none" stroke="#F3E9DC" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+      </g>
+      <!-- ears -->
+      <path d="M84 96 L100 52 L122 84 Z" fill="#241712"/>
+      <path d="M176 96 L160 52 L138 84 Z" fill="#241712"/>
+      <!-- head -->
+      <ellipse cx="130" cy="140" rx="72" ry="66" fill="#241712"/>
+      <ellipse cx="130" cy="140" rx="58" ry="52" fill="#31201A"/>
+      <!-- apron bow -->
+      <path d="M118 196 l12 12 12 -12 -12 -8 Z" fill="#D96C3F"/>
+      <!-- face discs -->
+      <circle cx="106" cy="136" r="26" fill="#171009"/>
+      <circle cx="154" cy="136" r="26" fill="#171009"/>
+      <!-- eyes -->
+      <circle cx="106" cy="136" r="13" fill="#C68B59"/>
+      <circle cx="154" cy="136" r="13" fill="#C68B59"/>
+      <g class="owl-pupils">
+        <circle cx="106" cy="136" r="6" fill="#171009"/>
+        <circle cx="154" cy="136" r="6" fill="#171009"/>
+        <circle cx="103.5" cy="133.5" r="2" fill="#F3E9DC"/>
+        <circle cx="151.5" cy="133.5" r="2" fill="#F3E9DC"/>
+      </g>
+      <g class="owl-lids" fill="#31201A">
+        <ellipse cx="106" cy="136" rx="14" ry="14"/>
+        <ellipse cx="154" cy="136" rx="14" ry="14"/>
+      </g>
+      <!-- beak -->
+      <path d="M130 146 l-7 13 h14 Z" fill="#D96C3F"/>
+      <!-- wing -->
+      <path class="owl-wing" d="M196 150 q26 18 8 44 q-14 18 -34 8 q22 -6 26 -52Z" fill="#241712"/>
+    </svg>
+    <div class="owl-shadow"></div>
+  </div>
+
+  <div class="hero-meta">
+    <span class="meta-item reveal">Rambla 1912</span>
+    <span class="meta-sep">·</span>
+    <span class="meta-item reveal">Mar–Dom · 8 a 20 h</span>
+    <span class="meta-sep">·</span>
+    <span class="meta-item reveal">scroll ↓</span>
+  </div>
+</section>
+
+<!-- ══════════════ MARQUEE ══════════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>single origin</span><i>✦</i><span>tueste medio</span><i>✦</i><span>montevideo</span><i>✦</i><span>desde 2019</span><i>✦</i><span>preparado a mano</span><i>✦</i>
+    <span>single origin</span><i>✦</i><span>tueste medio</span><i>✦</i><span>montevideo</span><i>✦</i><span>desde 2019</span><i>✦</i><span>preparado a mano</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ══════════════ HISTORIA ══════════════ -->
+<section class="story" id="historia">
+  <div class="story-grid">
+    <div class="story-copy">
+      <p class="section-kicker reveal">— Nuestra historia</p>
+      <h2 class="section-title reveal">Del grano<br>a la <em>memoria</em></h2>
+      <p class="story-p reveal">
+        ORIGEN nació en una esquina de la Rambla con una idea simple: el café
+        no es un producto, es un <strong>recuerdo</strong>. Recuperamos lotes de
+        pequeños productores de Brasil, Colombia y Etiopía, los tostamos acá en
+        Montevideo y los servimos en el momento exacto en el que empiezan a contar su historia.
+      </p>
+      <p class="story-p reveal">
+        Detrás del mostrador trabaja <strong>Búho</strong>, nuestro barista de guardia.
+        No habla mucho. Pero cada mañana ajusta la molienda, calibra la máquina
+        y sostiene la taza como si fuera la última en la Tierra.
+      </p>
+      <div class="story-stats reveal">
+        <div class="stat"><b data-count="7">0</b><span>origenes</span></div>
+        <div class="stat"><b data-count="42">0</b><span>tostadas por semana</span></div>
+        <div class="stat"><b data-count="1912">0</b><span>la rambla</span></div>
+      </div>
+    </div>
+    <div class="story-art reveal" aria-hidden="true">
+      <div class="art-card art-a">
+        <svg viewBox="0 0 200 260"><ellipse cx="100" cy="140" rx="62" ry="78" fill="#241712"/><ellipse cx="78" cy="120" rx="22" ry="22" fill="#C68B59"/><ellipse cx="122" cy="120" rx="22" ry="22" fill="#C68B59"/><circle cx="78" cy="120" r="9" fill="#171009"/><circle cx="122" cy="120" r="9" fill="#171009"/><path d="M100 134l-8 15h16z" fill="#D96C3F"/><path d="M70 210 h60 v18 a10 10 0 0 1 -10 10 h-40 a10 10 0 0 1 -10 -10Z" fill="#F3E9DC"/></svg>
+        <span class="art-label">Búho · barista de guardia</span>
+      </div>
+      <div class="art-card art-b">
+        <svg viewBox="0 0 200 260"><circle cx="100" cy="130" r="70" fill="none" stroke="#C68B59" stroke-width="3" stroke-dasharray="6 8"/><circle cx="100" cy="130" r="46" fill="#D96C3F"/><path d="M100 84 q-4 22 0 46 q4 24 0 46" stroke="#171009" stroke-width="3" fill="none"/><text x="100" y="120" text-anchor="middle" fill="#F3E9DC" font-size="20" font-family="Georgia, serif" font-style="italic">lote 07</text></svg>
+        <span class="art-label">Etiopía · Guji Uraga</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CARTA ══════════════ -->
+<section class="menu" id="menu">
+  <div class="menu-head">
+    <p class="section-kicker reveal">— La carta</p>
+    <h2 class="section-title reveal">Lo que servimos<br><em>hoy</em></h2>
+  </div>
+
+  <div class="menu-tabs reveal" role="tablist">
+    <button class="tab active" data-tab="espresso" role="tab">Espresso</button>
+    <button class="tab" data-tab="filtrados" role="tab">Filtrados</button>
+    <button class="tab" data-tab="pasteleria" role="tab">Pastelería</button>
+  </div>
+
+  <div class="menu-panels">
+    <div class="panel active" id="panel-espresso">
+      <div class="dish reveal"><h3>Espresso doble<em>raspado de cacao</em></h3><span class="dots"></span><b>$U 140</b></div>
+      <div class="dish reveal"><h3>Cortado<em>en vaso de vidrio soplado</em></h3><span class="dots"></span><b>$U 160</b></div>
+      <div class="dish reveal"><h3>Flat white<em>arte latte, siempre</em></h3><span class="dots"></span><b>$U 190</b></div>
+      <div class="dish reveal"><h3>Cappuccino ORIGEN<em>canela de Ceylán</em></h3><span class="dots"></span><b>$U 180</b></div>
+    </div>
+    <div class="panel" id="panel-filtrados">
+      <div class="dish reveal"><h3>V60 · Etiopía Guji<em>notas de durazno y bergamota</em></h3><span class="dots"></span><b>$U 220</b></div>
+      <div class="dish reveal"><h3>Chemex · Colombia Huila<em>caramelo, panela</em></h3><span class="dots"></span><b>$U 240</b></div>
+      <div class="dish reveal"><h3>Prensa · Brasil Cerrado<em>chocolate 70%</em></h3><span class="dots"></span><b>$U 200</b></div>
+      <div class="dish reveal"><h3>Cold brew 18 h<em>con hielo de café</em></h3><span class="dots"></span><b>$U 210</b></div>
+    </div>
+    <div class="panel" id="panel-pasteleria">
+      <div class="dish reveal"><h3>Torta de almendras<em>glaseado de café</em></h3><span class="dots"></span><b>$U 190</b></div>
+      <div class="dish reveal"><h3>Medialuna artesanal<em>manteca, 48 h de fermentación</em></h3><span class="dots"></span><b>$U 90</b></div>
+      <div class="dish reveal"><h3>Brownie de origen<em>con granos de cacao</em></h3><span class="dots"></span><b>$U 160</b></div>
+      <div class="dish reveal"><h3>Alfajor ORIGEN<em>dulce de leche, chocolate 64%</em></h3><span class="dots"></span><b>$U 80</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ RITUAL ══════════════ -->
+<section class="ritual" id="ritual">
+  <p class="section-kicker reveal">— El ritual</p>
+  <h2 class="section-title reveal">Cuatro gestos,<br>ningún <em>atajo</em></h2>
+  <div class="ritual-grid">
+    <article class="step reveal"><span class="step-n">01</span><h3>Origen</h3><p>Elegimos fincas pequeñas y pagamos por encima del precio de mercado. Cada lote llega con nombre y apellido.</p></article>
+    <article class="step reveal"><span class="step-n">02</span><h3>Tueste</h3><p>Tostamos dos veces por semana, en tandas de 12 kg. Nunca pasamos del día 14 luego del tueste.</p></article>
+    <article class="step reveal"><span class="step-n">03</span><h3>Calibración</h3><p>Cada mañana, Búho ajusta la molienda con la humedad de la Rambla. Es quirúrgico.</p></article>
+    <article class="step reveal"><span class="step-n">04</span><h3>Servicio</h3><p>Agua a 93°, extracción de 27 segundos, taza precalentada. El resto es silencio y sabor.</p></article>
+  </div>
+</section>
+
+<!-- ══════════════ GALERÍA ══════════════ -->
+<section class="gallery" id="galeria">
+  <p class="section-kicker reveal">— Galería</p>
+  <h2 class="section-title reveal">El espacio<br>en <em>movimiento</em></h2>
+  <div class="gallery-grid">
+    <figure class="g-card g1 reveal"><div class="g-art"><svg viewBox="0 0 200 260"><rect width="200" height="260" fill="#241712"/><circle cx="100" cy="110" r="52" fill="#C68B59"/><circle cx="100" cy="110" r="52" fill="none" stroke="#F3E9DC" stroke-width="2"/><path d="M60 200 h80 M70 220 h60" stroke="#D96C3F" stroke-width="4"/></svg></div><figcaption>Vajilla de vidrio soplado</figcaption></figure>
+    <figure class="g-card g2 reveal"><div class="g-art"><svg viewBox="0 0 200 260"><rect width="200" height="260" fill="#171009"/><path d="M40 190 q60 -90 120 0" stroke="#D96C3F" stroke-width="6" fill="none"/><circle cx="100" cy="120" r="30" fill="#F3E9DC" opacity=".15"/></svg></div><figcaption>La barra a las 8:02</figcaption></figure>
+    <figure class="g-card g3 reveal"><div class="g-art"><svg viewBox="0 0 200 260"><rect width="200" height="260" fill="#31201A"/><ellipse cx="100" cy="130" rx="55" ry="70" fill="#241712"/><circle cx="82" cy="115" r="16" fill="#C68B59"/><circle cx="118" cy="115" r="16" fill="#C68B59"/></svg></div><figcaption>Búho, retrato de estudio</figcaption></figure>
+    <figure class="g-card g4 reveal"><div class="g-art"><svg viewBox="0 0 200 260"><rect width="200" height="260" fill="#120B08"/><path d="M30 200 q70 -110 140 0" stroke="#C68B59" stroke-width="5" fill="none"/><path d="M50 90 h100" stroke="#F3E9DC" stroke-width="2" stroke-dasharray="4 10"/></svg></div><figcaption>Tueste del martes</figcaption></figure>
+    <figure class="g-card g5 reveal"><div class="g-art"><svg viewBox="0 0 200 260"><rect width="200" height="260" fill="#241712"/><path d="M100 60 l40 100 h-80 Z" fill="#D96C3F" opacity=".8"/><circle cx="100" cy="190" r="26" fill="#F3E9DC"/></svg></div><figcaption>Cristales de cold brew</figcaption></figure>
+    <figure class="g-card g6 reveal"><div class="g-art"><svg viewBox="0 0 200 260"><rect width="200" height="260" fill="#171009"/><ellipse cx="100" cy="140" rx="70" ry="40" fill="#31201A"/><ellipse cx="100" cy="132" rx="44" ry="22" fill="#C68B59"/></svg></div><figcaption>Crema, primer plano</figcaption></figure>
+  </div>
+</section>
+
+<!-- ══════════════ RESERVAS ══════════════ -->
+<section class="reserve" id="reservas">
+  <div class="reserve-card reveal">
+    <p class="section-kicker">— Reservas</p>
+    <h2 class="section-title">Guardá<br>tu <em>momento</em></h2>
+    <form class="reserve-form" id="reserveForm" autocomplete="off">
+      <label class="field"><span>Nombre</span><input type="text" name="nombre" placeholder="¿Cómo te llamás?" required></label>
+      <div class="field-row">
+        <label class="field"><span>Fecha</span><input type="date" name="fecha" required></label>
+        <label class="field"><span>Hora</span>
+          <select name="hora" required>
+            <option value="">Elegí</option>
+            <option>8:00</option><option>9:30</option><option>11:00</option>
+            <option>12:30</option><option>16:00</option><option>18:30</option>
+          </select>
+        </label>
+        <label class="field"><span>Personas</span>
+          <select name="personas" required>
+            <option value="">Elegí</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+          </select>
+        </label>
+      </div>
+      <button class="btn btn-solid btn-wide" type="submit" data-magnetic>Confirmar reserva</button>
+      <p class="form-note" id="formNote">Te esperamos en Rambla 1912, Punta Carretas.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="f-brand">
+      <span class="f-logo">ORIGEN</span>
+      <p>Café de especialidad<br>Rambla 1912 · Punta Carretas<br>Montevideo, Uruguay</p>
+    </div>
+    <div class="f-col"><h4>Horario</h4><p>Mar – Dom<br>8:00 — 20:00<br>Lunes: descanso</p></div>
+    <div class="f-col"><h4>Seguinos</h4><p><a href="#" >Instagram</a><br><a href="#">WhatsApp</a><br><a href="#">Spotify — la playlist</a></p></div>
+    <div class="f-col"><h4>Créditos</h4><p>Diseño & código:<br><a href="https://github.com/Muhammad-Whiz">Búho Labs</a><br>2026 — con calma</p></div>
+  </div>
+  <div class="footer-marquee" aria-hidden="true">
+    <span>origen · origen · origen · origen · origen · origen · origen · origen ·&nbsp;</span>
+    <span>origen · origen · origen · origen · origen · origen · origen · origen ·&nbsp;</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

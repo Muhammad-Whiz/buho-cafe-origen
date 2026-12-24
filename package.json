@@ -1,0 +1,12 @@
+{
+  "name": "buho-cafe-origen",
+  "version": "1.0.0",
+  "description": "ORIGEN — signature specialty coffee brand website. Pure HTML/CSS/JS, zero dependencies.",
+  "scripts": {
+    "start": "npx --yes serve -l 3000 .",
+    "start:python": "python3 -m http.server 3000"
+  },
+  "keywords": ["cafe", "coffee", "awwwards", "signature-brand", "montevideo", "búho"],
+  "author": "Búho Labs — Muhammad Whiz",
+  "license": "MIT"
+}

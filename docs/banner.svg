@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#120B08"/>
+      <stop offset="70%" stop-color="#241712"/>
+      <stop offset="100%" stop-color="#31201A"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D96C3F" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D96C3F" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C68B59" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cupg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3E9DC"/>
+      <stop offset="100%" stop-color="#D9CBB8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sw { animation: sw 8s ease-in-out infinite alternate; }
+    @keyframes sw { from { transform: translateX(-480px);} to { transform: translateX(480px);} }
+    .st1 { animation: steam 3.2s linear infinite; }
+    .st2 { animation: steam 3.2s .7s linear infinite; }
+    .st3 { animation: steam 3.2s 1.4s linear infinite; }
+    @keyframes steam { 0% { stroke-dashoffset: 70; opacity: 0;} 25% { opacity: .85;} 75% { opacity: .4;} 100% { stroke-dashoffset: -70; opacity: 0;} }
+    .bob { animation: bob 5s ease-in-out infinite; transform-origin: center; }
+    @keyframes bob { 0%,100% { transform: translateY(0);} 50% { transform: translateY(-7px);} }
+    .tw { animation: tw 3.4s ease-in-out infinite; }
+    .tw.d1 { animation-delay: .8s; } .tw.d2 { animation-delay: 1.6s; } .tw.d3 { animation-delay: 2.4s; }
+    @keyframes tw { 0%,100% { opacity:.12; } 50% { opacity:.85; } }
+    .bean { animation: beanFloat 6s ease-in-out infinite; }
+    .bean.b2 { animation-delay: 1.2s; } .bean.b3 { animation-delay: 2.3s; } .bean.b4 { animation-delay: 3.4s; }
+    @keyframes beanFloat { 0%,100% { transform: translateY(0) rotate(0deg);} 50% { transform: translateY(-14px) rotate(9deg);} }
+  </style>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+
+  <!-- ambient beans -->
+  <g fill="#C68B59">
+    <g class="bean" opacity=".5"><ellipse cx="180" cy="90" rx="16" ry="22" transform="rotate(24 180 90)"/><path d="M172 72 q8 18 0 36" stroke="#241712" stroke-width="3" fill="none"/></g>
+    <g class="bean b2" opacity=".4"><ellipse cx="1060" cy="120" rx="14" ry="20" transform="rotate(-30 1060 120)"/><path d="M1053 103 q7 17 0 34" stroke="#241712" stroke-width="3" fill="none"/></g>
+    <g class="bean b3" opacity=".45"><ellipse cx="320" cy="330" rx="13" ry="18" transform="rotate(-18 320 330)"/><path d="M314 315 q6 15 0 30" stroke="#241712" stroke-width="3" fill="none"/></g>
+    <g class="bean b4" opacity=".4"><ellipse cx="900" cy="320" rx="15" ry="21" transform="rotate(30 900 320)"/><path d="M893 302 q7 18 0 36" stroke="#241712" stroke-width="3" fill="none"/></g>
+  </g>
+
+  <!-- twinkles -->
+  <g fill="#F3E9DC">
+    <circle class="tw" cx="480" cy="70" r="2"/>
+    <circle class="tw d1" cx="700" cy="90" r="2.2"/>
+    <circle class="tw d2" cx="560" cy="330" r="1.8"/>
+    <circle class="tw d3" cx="780" cy="300" r="1.6"/>
+  </g>
+
+  <!-- coffee cup -->
+  <g class="bob">
+    <!-- steam -->
+    <g stroke="#F3E9DC" stroke-width="6" stroke-linecap="round" fill="none">
+      <path class="st1" stroke-dasharray="70" d="M556 168 q-10 -18 0 -34 q10 -16 0 -32"/>
+      <path class="st2" stroke-dasharray="70" d="M600 162 q-10 -20 0 -38 q10 -18 0 -34"/>
+      <path class="st3" stroke-dasharray="70" d="M644 168 q-10 -18 0 -34 q10 -16 0 -32"/>
+    </g>
+    <!-- saucer -->
+    <ellipse cx="600" cy="268" rx="130" ry="16" fill="#241712"/>
+    <ellipse cx="600" cy="264" rx="108" ry="12" fill="#31201A"/>
+    <!-- cup -->
+    <path d="M500 176 h200 v40 a72 60 0 0 1 -200 0 Z" fill="url(#cupg)"/>
+    <path d="M700 184 q40 6 38 34 q-2 26 -40 24" fill="none" stroke="#F3E9DC" stroke-width="10" stroke-linecap="round"/>
+    <!-- coffee surface -->
+    <ellipse cx="600" cy="178" rx="96" ry="14" fill="#6B4226"/>
+    <!-- owl face on the cup -->
+    <circle cx="570" cy="200" r="12" fill="#171009"/>
+    <circle cx="630" cy="200" r="12" fill="#171009"/>
+    <circle cx="570" cy="200" r="6" fill="#C68B59"/>
+    <circle cx="630" cy="200" r="6" fill="#C68B59"/>
+    <path d="M600 204 l-6 10 h12 Z" fill="#D96C3F"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="600" y="356" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="20" fill="#F3E9DC" font-weight="bold">ORIGEN</text>
+  <text x="600" y="392" text-anchor="middle" font-family="Verdana, sans-serif" font-size="15" letter-spacing="7" fill="#D96C3F">CAFÉ DE ESPECIALIDAD · MONTEVIDEO · DESDE 2019</text>
+
+  <rect class="sw" x="100" width="300" height="420" fill="url(#sweep)"/>
+</svg>
