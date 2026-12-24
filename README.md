@@ -15,6 +15,23 @@
 
 ---
 
+## Real screenshots — captured from the live build
+
+<div align="center">
+<table>
+  <tr>
+    <td><img src="docs/shot-hero.png" alt="ORIGEN hero — giant serif wordmark and owl barista" width="100%"/><sub><b>Hero</b> — Fraunces wordmark, film grain, the owl barista</sub></td>
+    <td><img src="docs/shot-menu.png" alt="La carta — dotted leader price list" width="100%"/><sub><b>La carta</b> — dotted-leader price list, ember accents</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/shot-ritual.png" alt="El ritual — four gesture cards" width="100%"/><sub><b>El ritual</b> — four gesture cards, gradient wipe on hover</sub></td>
+    <td><img src="docs/shot-gallery.png" alt="Galería — 3D tilt cards" width="100%"/><sub><b>Galería</b> — 3D tilt cards reacting to your mouse</sub></td>
+  </tr>
+</table>
+</div>
+
+---
+
 ## ORIGEN · Café de Especialidad — Montevideo 🦉☕
 
 A **signature brand café website** designed the way Awwwards juries look at sites:
